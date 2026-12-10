@@ -3,10 +3,29 @@
   --dark: #1f2937;
   --accent: #3b82f6;
   --accent-hover: #2563eb;
+  --radius: 12px;
+
   --bg: #f3f4f6;
+  --surface: #ffffff;
   --card: #f9fafb;
   --text: #222;
-  --radius: 12px;
+  --heading: #1f2937;
+  --muted: #4b5563;
+  --close-bg: #e5e7eb;
+  --close-hover: #d1d5db;
+}
+
+[data-theme="dark"] {
+  --dark: #0b1220;
+  --bg: #111827;
+  --surface: #1f2937;
+  --card: #374151;
+  --text: #f3f4f6;
+  --heading: #f9fafb;
+  --muted: #9ca3af;
+  --close-bg: #4b5563;
+  --close-hover: #6b7280;
+  color-scheme: dark;
 }
 
 * {
@@ -22,6 +41,7 @@ body {
   line-height: 1.6;
   color: var(--text);
   background: var(--bg);
+  transition: background 0.3s, color 0.3s;
 }
 
 #root {
@@ -80,6 +100,13 @@ p {
   border-bottom-color: var(--accent);
 }
 
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
 /* ========== 3. Основний контент ========== */
 .main {
   flex: 1;
@@ -91,7 +118,7 @@ p {
 
 .page {
   padding: 28px;
-  background: #fff;
+  background: var(--surface);
   border-radius: var(--radius);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
@@ -107,8 +134,14 @@ p {
   gap: 24px;
 }
 
+.columns + .columns {
+  margin-top: 24px;
+}
+
 .card {
   flex: 1;
+  display: flex;
+  flex-direction: column;
   padding: 20px;
   background: var(--card);
   border-radius: 8px;
@@ -116,7 +149,7 @@ p {
 
 .card h3 {
   margin-bottom: 10px;
-  color: var(--dark);
+  color: var(--heading);
 }
 
 .card .btn {
@@ -160,6 +193,8 @@ p {
   padding: 0;
   border: none;
   border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
 }
 
@@ -194,14 +229,15 @@ p {
   height: 36px;
   border: none;
   border-radius: 50%;
-  background: #e5e7eb;
+  background: var(--close-bg);
+  color: var(--text);
   font-size: 1rem;
   cursor: pointer;
   transition: background 0.2s;
 }
 
 .modal-close:hover {
-  background: #d1d5db;
+  background: var(--close-hover);
 }
 
 .refs {
@@ -257,9 +293,9 @@ p {
 
 .songs-note {
   max-width: 720px;
-  margin: 32px auto 0;
-  padding: 24px 32px;
-  background: #f9fafb;
+  margin: 0 auto 24px;
+  padding: 20px 28px;
+  background: var(--card);
   border-radius: 16px;
   text-align: center;
 }
@@ -268,5 +304,92 @@ p {
   margin: 0;
   font-size: 1rem;
   line-height: 1.7;
-  color: #1f2937;
+  color: var(--text);
+}
+
+/* ========== 9. Картинки та обкладинки альбомів ========== */
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.album-cover {
+  margin: 16px 0 0;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.album-cover img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.album-cover figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.card-photo {
+  margin: 0;
+}
+
+.card-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+}
+
+.card-photo figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.media-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.media-tile {
+  flex: 1 1 240px;
+  max-width: 300px;
+  margin: 0;
+  padding: 14px;
+  background: var(--card);
+  border-radius: 8px;
+}
+
+.media-tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+}
+
+.media-tile.portrait img {
+  aspect-ratio: 4 / 3;
+  object-position: center 20%;
+}
+
+.media-tile figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
 }

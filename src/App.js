@@ -7,10 +7,14 @@ import Facts from "./pages/Facts";
 import Bio from "./pages/Bio";
 import Songs from "./pages/Songs";
 import NotFound from "./pages/NotFound";
+import ThemeToggle from "./ThemeToggle";
+
 
 export default function App() {
   return (
+    
     <Routes>
+      
       <Route element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="who" element={<Who />} />

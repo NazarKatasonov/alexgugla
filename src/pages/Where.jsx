@@ -1,3 +1,6 @@
+import raceCover from "../img/race.jpg";
+import rulesCover from "../img/rules.jpg";
+
 export default function Where() {
   return (
     <section className="page">
@@ -17,6 +20,16 @@ export default function Where() {
           <p>The most important moment of his childhood came when he was thirteen. His parents bought a Mac with GarageBand, and he discovered that he could record, layer sounds and even change his own voice in one program. He started making songs and burning them onto CDs to give to people. He has said that this was the biggest change of his life, because recording was more rewarding than anything else he did at the time. In high school he would go to class, work until evening, come home and record songs all night.
 </p>
         </article>
+      </div>
+      <div className="media-strip">
+        <figure className="media-tile">
+          <img src={raceCover} alt="Race album cover by Alex G" />
+          <figcaption>Race (2010)</figcaption>
+        </figure>
+        <figure className="media-tile">
+          <img src={rulesCover} alt="Rules album cover by Alex G" />
+          <figcaption>Rules (2012)</figcaption>
+        </figure>
       </div>
     </section>
   );

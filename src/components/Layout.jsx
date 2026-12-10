@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { NavLink, Link, Outlet } from "react-router-dom";
 import Modal from "./Modal";
-
+import ThemeToggle from "../ThemeToggle";
 const references = [
   { text: "Alex G. (n.d.). Bio.", url: "https://www.alexgtour.org/bio" },
   { text: "Alex G. (n.d.). In Wikipedia. Retrieved December 10, 2026, from", url: "https://en.wikipedia.org/wiki/Alex_G" },
@@ -30,6 +30,7 @@ export default function Layout() {
           <NavLink to="/facts">Facts</NavLink>
           <NavLink to="/bio">Biography</NavLink>
           <NavLink to="/songs">Discography</NavLink>
+          <ThemeToggle />
         </nav>
       </header>
 

@@ -1,3 +1,7 @@
+import dsuCover from "../img/dsu.jpg";
+import tvGlowCover from "../img/i_saw_the_tv_glow.jpg";
+import headlightsCover from "../img/headlights.jpg";
+
 export default function Facts() {
   return (
     <section className="page">
@@ -18,6 +22,20 @@ export default function Facts() {
           <p>He has also worked outside his own albums. In 2016, Frank Ocean asked him to contribute to the albums Endless and Blonde, which introduced his name to a much wider audience. He has also composed the scores for two films by the director Jane Schoenbrun, We're All Going to the World's Fair and I Saw the TV Glow, and he co-wrote and produced about half of Halsey's album The Great Impersonator. On stage he plays with a band, and he says that performing feels completely different from recording. Writing is a private ritual for him, while a concert is more like throwing a party.
 </p>
         </article>
+      </div>
+      <div className="media-strip">
+        <figure className="media-tile">
+          <img src={dsuCover} alt="DSU album cover painted by Rachel Giannascoli" />
+          <figcaption>DSU (2014)</figcaption>
+        </figure>
+        <figure className="media-tile">
+          <img src={tvGlowCover} alt="I Saw the TV Glow film score cover by Alex G" />
+          <figcaption>I Saw the TV Glow (2024)</figcaption>
+        </figure>
+        <figure className="media-tile">
+          <img src={headlightsCover} alt="Headlights album cover painted by Rachel Giannascoli" />
+          <figcaption>Headlights (2025)</figcaption>
+        </figure>
       </div>
     </section>
   );

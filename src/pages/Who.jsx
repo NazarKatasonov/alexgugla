@@ -1,3 +1,5 @@
+import alexGSxsw from "../img/alex_g_sxsw.jpg";
+
 export default function Who() {
   return (
     <section className="page">
@@ -16,6 +18,12 @@ export default function Who() {
           <p>His first albums spread slowly through regular talks with neighbors and friends, music forums and social media, and they built a loyal audience long before he played big festivals. He became an example for tons of young people, that a guitar, laptop, microphone and patience could lead you to the top of musical culture.
 </p>
         </article>
+      </div>
+      <div className="media-strip">
+        <figure className="media-tile portrait">
+          <img src={alexGSxsw} alt="Alex G performing at SXSW 2015" />
+          <figcaption>Alex G performing (2015)</figcaption>
+        </figure>
       </div>
     </section>
   );
