@@ -1,14 +1,26 @@
 {
   "files": {
-    "main.css": "/alexgugla/static/css/main.ab9fe4d0.css",
-    "main.js": "/alexgugla/static/js/main.51b83624.js",
+    "main.css": "/alexgugla/static/css/main.c0fa8bee.css",
+    "main.js": "/alexgugla/static/js/main.c284e032.js",
     "static/media/Forever.mp4": "/alexgugla/static/media/Forever.fa98b2d1b7030545afc1.mp4",
+    "static/media/alex_g_sxsw.jpg": "/alexgugla/static/media/alex_g_sxsw.34405274b87fe857f5e5.jpg",
+    "static/media/dsu.jpg": "/alexgugla/static/media/dsu.b9706b1c87a6d707f272.jpg",
+    "static/media/headlights.jpg": "/alexgugla/static/media/headlights.a54cf7b68a4ca5d9a305.jpg",
+    "static/media/god_save_the_animals.jpg": "/alexgugla/static/media/god_save_the_animals.0e40d30207239d894ea9.jpg",
+    "static/media/trick.jpg": "/alexgugla/static/media/trick.04c48dff91372f6315e6.jpg",
+    "static/media/house_of_sugar.jpg": "/alexgugla/static/media/house_of_sugar.d6d7393608b583d90c38.jpg",
+    "static/media/rules.jpg": "/alexgugla/static/media/rules.d72e4db7d612575ba2b4.jpg",
+    "static/media/i_saw_the_tv_glow.jpg": "/alexgugla/static/media/i_saw_the_tv_glow.1554e4e619c77eeeb5bf.jpg",
+    "static/media/race.jpg": "/alexgugla/static/media/race.e050466ce25a5c779224.jpg",
+    "static/media/alex_g_live.jpg": "/alexgugla/static/media/alex_g_live.10fc847521dd7a0d7bd8.jpg",
+    "static/media/nintendo_64.jpg": "/alexgugla/static/media/nintendo_64.72b0d5064cd4fde9378c.jpg",
+    "static/media/unreleased_right.jpg": "/alexgugla/static/media/unreleased_right.6ea0147b9318d77def35.jpg",
     "index.html": "/alexgugla/index.html",
-    "main.ab9fe4d0.css.map": "/alexgugla/static/css/main.ab9fe4d0.css.map",
-    "main.51b83624.js.map": "/alexgugla/static/js/main.51b83624.js.map"
+    "main.c0fa8bee.css.map": "/alexgugla/static/css/main.c0fa8bee.css.map",
+    "main.c284e032.js.map": "/alexgugla/static/js/main.c284e032.js.map"
   },
   "entrypoints": [
-    "static/css/main.ab9fe4d0.css",
-    "static/js/main.51b83624.js"
+    "static/css/main.c0fa8bee.css",
+    "static/js/main.c284e032.js"
   ]
 }
