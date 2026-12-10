@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/alexgugla/static/css/main.c0fa8bee.css",
-    "main.js": "/alexgugla/static/js/main.c284e032.js",
+    "main.css": "/alexgugla/static/css/main.1ee81a7e.css",
+    "main.js": "/alexgugla/static/js/main.6b2a472c.js",
     "static/media/Forever.mp4": "/alexgugla/static/media/Forever.fa98b2d1b7030545afc1.mp4",
     "static/media/alex_g_sxsw.jpg": "/alexgugla/static/media/alex_g_sxsw.34405274b87fe857f5e5.jpg",
     "static/media/dsu.jpg": "/alexgugla/static/media/dsu.b9706b1c87a6d707f272.jpg",
@@ -16,11 +16,11 @@
     "static/media/nintendo_64.jpg": "/alexgugla/static/media/nintendo_64.72b0d5064cd4fde9378c.jpg",
     "static/media/unreleased_right.jpg": "/alexgugla/static/media/unreleased_right.6ea0147b9318d77def35.jpg",
     "index.html": "/alexgugla/index.html",
-    "main.c0fa8bee.css.map": "/alexgugla/static/css/main.c0fa8bee.css.map",
-    "main.c284e032.js.map": "/alexgugla/static/js/main.c284e032.js.map"
+    "main.1ee81a7e.css.map": "/alexgugla/static/css/main.1ee81a7e.css.map",
+    "main.6b2a472c.js.map": "/alexgugla/static/js/main.6b2a472c.js.map"
   },
   "entrypoints": [
-    "static/css/main.c0fa8bee.css",
-    "static/js/main.c284e032.js"
+    "static/css/main.1ee81a7e.css",
+    "static/js/main.6b2a472c.js"
   ]
 }
