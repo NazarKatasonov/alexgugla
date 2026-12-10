@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/alexgugla/static/css/main.ab9fe4d0.css",
+    "main.js": "/alexgugla/static/js/main.edb622ae.js",
+    "static/media/Forever.mp4": "/alexgugla/static/media/Forever.fa98b2d1b7030545afc1.mp4",
+    "index.html": "/alexgugla/index.html",
+    "main.ab9fe4d0.css.map": "/alexgugla/static/css/main.ab9fe4d0.css.map",
+    "main.edb622ae.js.map": "/alexgugla/static/js/main.edb622ae.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab9fe4d0.css",
+    "static/js/main.edb622ae.js"
+  ]
+}
