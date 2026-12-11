@@ -16,7 +16,7 @@ const [videoOpen, setVideoOpen] = useState(false);
           </article>
           <article className="card">
             <h3>Video</h3>
-            <p>Here you can see the video, of me playing Forever by Alex G.</p>
+            <p>Here you can see the video of me playing Forever by Alex G.</p>
             <button className="btn" onClick={() => setVideoOpen(true)}>
               Watch video
             </button>
