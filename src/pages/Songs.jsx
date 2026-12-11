@@ -31,7 +31,7 @@ export default function Songs() {
         </article>
         <article className="card">
           <h3>Nintendo 64</h3>
-          <p>Nintendo 64 is also an unreleased song from his early years, and it is often named as one of the most popular songs of this kind among fans. The fact that it was never officially released is part of its charm. People shared it, searched for it and kept it alive only because they loved it, which shows how much of Alex G's audience was built by fans themselves. The songs, like any of his, carries its own story, which makes it even better.
+          <p>Nintendo 64 is also an unreleased song from his early years, and it is often named as one of the most popular songs of this kind among fans. The fact that it was never officially released is part of its charm. People shared it, searched for it and kept it alive only because they loved it, which shows how much of Alex G's audience was built by fans themselves. This song, like any of his, carries its own story, which makes it even better.
 </p>
           <figure className="album-cover">
             <img src={nintendo64Cover} alt="Nintendo 64 — alexgoffline cover art" />

@@ -19,7 +19,7 @@ export default function Facts() {
         </article>
         <article className="card">
          
-          <p>He has also worked outside his own albums. In 2016, Frank Ocean asked him to contribute to the albums Endless and Blonde, which introduced his name to a much wider audience. He has also composed the scores for two films by the director Jane Schoenbrun, We're All Going to the World's Fair and I Saw the TV Glow, and he co-wrote and produced about half of Halsey's album The Great Impersonator. On stage he plays with a band, and he says that performing feels completely different from recording. Writing is a private ritual for him, while a concert is more like throwing a party.
+          <p>He has also worked outside his own albums. In 2016, Frank Ocean asked him to contribute to the albums Endless and Blonde, which introduced his name to a much wider audience. He has also composed the scores for three films by the director Jane Schoenbrun, We're All Going to the World's Fair, I Saw the TV Glow and Teenage Sex And Death At Camp Miasma, and he co-wrote and produced about half of Halsey's album The Great Impersonator. On stage he plays with a band, and he says that performing feels completely different from recording. Writing is a private ritual for him, while a concert is more like throwing a party.
 </p>
         </article>
       </div>
